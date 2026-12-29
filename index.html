@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>看見世界，塑造自己</title>
-<meta name="claude:search" content="A bilingual (Traditional Chinese and English) interactive learning hub for high school and university students. It gathers 15 web lessons, videos and mind maps on direction, self-directed learning, learning portfolios and admission interviews, with a question finder, a clickable portfolio map and a one-page starting card. Dark crimson, black and white, in an editorial style.">
+<meta name="claude:search" content="A bilingual (Traditional Chinese and English) interactive learning hub for high school students, parents and teachers. It gathers 15 web lessons, videos and mind maps on direction, self-directed learning, learning portfolios and admission interviews, with a question finder, a clickable portfolio map and a one-page starting card. Dark crimson, black and white, in an editorial style.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@700;900&display=swap">
 <style>
@@ -56,11 +56,11 @@ header button{border-color:#6f5a5d;color:#fff;padding:6px 12px;min-height:40px}h
 </div></section>
 
 <style>
-.find h2{margin-bottom:22px}#qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.find h2{margin-bottom:22px}#qs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 #qs button{justify-content:flex-start;text-align:left;padding:11px 14px;font-size:15px}
 #path{margin:24px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 #path li{border-top:3px solid var(--red);padding-top:12px}#path small{color:var(--mut);display:block;font-size:14px}
-@media(max-width:800px){#qs,#path{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1000px){#qs{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:800px){#path{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){#qs{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band alt find" id="find"><div class="in"><h2 data-t="fh"></h2><div id="qs"></div><ol id="path" aria-live="polite"></ol></div></section>
 
@@ -109,43 +109,43 @@ const IMG={"world": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYE
 const G='https://lolopodcast.github.io/';
 // 新增成品：在 ITEMS 加一列即可。s 分區、t 類型、a 適合對象、u 連結或 m 心智圖
 const ITEMS=[
-{id:'world',s:1,t:'map',a:['hs','uni'],m:'world',y:2024,zh:['學生－大學－產業','家庭、大學、產業與全球環境，怎麼影響你的學習和選擇。'],en:['Student, university, industry','How family, university, industry and the wider world shape what you learn and choose.']},
-{id:'industry',s:1,t:'map',a:['hs','uni'],m:'industry',y:2024,zh:['產學鏈結：從行業看到職務','行業、企業、部門、職位、職務，一層層看懂工作從哪裡來，以及各學群可以往哪裡去。'],en:['From industry to job role','Industry, company, department, position, role: where jobs come from, and where each field of study can lead.']},
+{id:'world',s:1,t:'map',a:['hs','uni','edu'],m:'world',y:2024,zh:['學生－大學－產業','家庭、大學、產業與全球環境，怎麼影響你的學習和選擇。'],en:['Student, university, industry','How family, university, industry and the wider world shape what you learn and choose.']},
+{id:'industry',s:1,t:'map',a:['hs','uni'],m:'industry',y:2024,zh:['從行業看到職務','行業、企業、部門、職位、職務，一層層看懂一份工作從哪裡來，各學群又可以往哪裡發展。'],en:['From industry to job role','Industry, company, department, position, role: where jobs come from, and where each field of study can lead.']},
 {id:'self',s:1,t:'map',a:['uni','hs'],m:'self',y:2023,zh:['過去、現在、未來的職涯規劃','原本會什麼、現在要學什麼、想要去哪裡。以人文社會領域大學生為例。'],en:['Past, now and future career plan','What you can do already, what to learn now, and where you want to go. Uses humanities and social science students as the example.']},
-{id:'fivep',s:1,t:'web',a:['uni','hs'],u:G+'5-Pairs-of-P-Principles-for-Future-Life-Career/',y:2026,zh:['人生與職涯的 5 對 P 原則','熱情與意義、專業與進步、回報與繁榮、同儕與夥伴、耐心與堅持。原是送給畢業生的話，也適合高中生提早想一想。'],en:['Five pairs of P principles','Passion and purpose, profession and progress, payoff and prosperity, peers and partners, patience and persistence. Written for graduates, and worth an early look in high school.']},
+{id:'fivep',s:1,t:'web',a:['hs','uni','edu'],u:G+'5-Pairs-of-P-Principles-for-Future-Life-Career/',y:2026,zh:['人生與職涯的 5 對 P 原則','熱情與意義、專業與進步、回報與繁榮、同儕與夥伴、耐心與堅持。原是送給畢業生的話，也適合高中生提早想一想。'],en:['Five pairs of P principles','Passion and purpose, profession and progress, payoff and prosperity, peers and partners, patience and persistence. Written for graduates, and worth an early look in high school.']},
 {id:'pm',s:1,t:'map',a:['hs','uni'],m:'pm',y:2025,zh:['產品經理要會什麼','把看似零散的商管課程，對應到一個真實的工作角色。'],en:['What a product manager needs','Maps business courses that can look scattered onto one real job.']},
 {id:'npd',s:1,t:'map',a:['uni'],m:'npd',y:2024,zh:['新產品開發流程','一項產品從企劃、開發到上市，會經過哪些階段、哪些部門。'],en:['New product development','The stages and departments a product passes through, from planning to launch.']},
-{id:'pmmc',s:1,t:'video',a:['hs','uni'],u:'https://youtu.be/tyyE5Fy0Vos',y:2024,d:'0:54',zh:['國際企業產品經理（PMMC）學分學程','不到一分鐘認識這個產學共構學程。開設狀況以系上公告為準。'],en:['PMMC credit programme','Under a minute on this programme for product managers of multinational corporations. Check the department for current availability.']},
-{id:'motiv',s:2,t:'web',a:['uni','edu'],u:G+'Motivation-Theories/',y:2026,zh:['學習動機飛輪','為什麼想學、相信自己學得會、覺得值得學：三種動機理論如何互相推動。'],en:['The motivation flywheel','Wanting to learn, believing you can, and finding it worthwhile: how three theories of motivation drive one another.']},
-{id:'think',s:2,t:'web',a:['uni','hs'],u:G+'Thinking-Upgrader/',y:2026,zh:['思維升級器','從分清事實與觀點開始，練習觀察、邏輯、研究、分析、假說與資料敘事。'],en:['Thinking Upgrader','Start by separating fact from opinion, then practise observation, logic, research, analysis, hypotheses and data storytelling.']},
-{id:'agentic',s:2,t:'web',a:['edu','uni'],u:G+'Agentic-AI-EMI-EML/',y:2026,zh:['Agentic AI × EMI/EML','AI 可以是教練、管家或工程師。用錯角色，作業完成了，學習卻沒有發生。原為教師工作坊教材。'],en:['Agentic AI × EMI/EML','AI can be a coach, a butler or an engineer. Pick the wrong role and the work gets done without any learning. From a teachers\u2019 workshop.']},
-{id:'decon',s:2,t:'web',a:['edu','uni'],u:G+'Breakdown-of-University-Campus-Professors/',y:2026,zh:['AI 時代教育大解構','以連續提問拆解學習方法、校園與教授的角色。有些觀點比較直接，歡迎帶著懷疑一起討論。'],en:['Deconstructing education in the AI era','A chain of questions about learning methods, campuses and professors. Some views are blunt, so feel free to question them.']},
-{id:'folio',s:3,t:'map',a:['hs'],m:'folio',y:2026,zh:['學習歷程檔案全圖','以「駱小白」為例，看六個部分怎麼連在一起，過去、現在、未來如何串成一條線。'],en:['A learning portfolio, mapped','How the six parts connect, and how past, present and future form one line.'],nz:'圖中的計分比例只是概略示意。各校系不同，請以當年度招生簡章為準。',ne:'The score weights on the map are only rough illustrations. They differ by department, so check the current admission guide.'},
-{id:'iv1',s:3,t:'video',a:['hs'],u:'https://youtu.be/IcLYRy45Oxg',y:2020,d:'10:22',zh:['大學入學面試（上）：形式與內容','面試怎麼進行、會問什麼。刊登於「大學生揍馬該」頻道。'],en:['Admission interviews 1: format and content','How interviews run and what is asked. In Mandarin, on a student-run channel.']},
-{id:'iv2',s:3,t:'video',a:['hs','edu'],u:'https://youtu.be/OedWDhQ0hns',y:2020,d:'13:25',zh:['大學入學面試（下）：準備與模擬','學生怎麼準備，師長怎麼當模擬面試官。'],en:['Admission interviews 2: preparing and practising','How students prepare, and how teachers can act as mock interviewers. In Mandarin.']},
-{id:'eot',s:3,t:'web',a:['hs','edu'],u:G+'EOT---Inclusive-Excellence_Excel-Over-Time/',y:2025,zh:['EOT：認識大學入學準備','重點不是你從哪裡出發，而是如何持續成長。招生制度以學校公告為準。'],en:['EOT: getting ready for university','What counts is how you keep growing, not where you began. See the university\u2019s notices for actual admission rules.']}
+{id:'pmmc',s:1,t:'video',a:['hs','uni'],u:'https://youtu.be/tyyE5Fy0Vos',y:2024,d:'0:54',zh:['國際企業產品經理（PMMC）學分學程','不到一分鐘，認識這個和業界合作的學程。開設狀況以系上公告為準。'],en:['Product manager credit programme (PMMC)','A one-minute look at a programme run with industry partners. Check with the department for current availability.']},
+{id:'motiv',s:2,t:'web',a:['edu','uni'],u:G+'Motivation-Theories/',y:2026,zh:['學習動機飛輪','為什麼想學？學得會嗎？值得學嗎？從三種動機理論，看學習的動力怎麼來。'],en:['The motivation flywheel','Why learn? Can I do it? Is it worth it? Three theories of motivation show where the drive to learn comes from.']},
+{id:'think',s:2,t:'web',a:['uni','hs'],u:G+'Thinking-Upgrader/',y:2026,zh:['思維升級器','從分清事實與觀點開始，練習觀察、推理、找資料、分析，再用資料說出你的發現。'],en:['Thinking Upgrader','Start by separating fact from opinion, then practise observing, reasoning, researching and analysing, and use data to share what you find.']},
+{id:'agentic',s:2,t:'web',a:['edu','uni'],u:G+'Agentic-AI-EMI-EML/',y:2026,zh:['AI 時代的英語授課與學習','AI 可以當教練、管家或工程師。用對角色，學習才會發生。原為教師工作坊教材（Agentic AI × EMI/EML），適合老師參考。'],en:['Teaching and learning in English with AI','AI can be a coach, a butler or an engineer, and the right role helps learning happen. From a teachers\u2019 workshop (Agentic AI × EMI/EML).']},
+{id:'decon',s:2,t:'web',a:['edu','uni'],u:G+'Breakdown-of-University-Campus-Professors/',y:2026,zh:['AI 時代教育大解構','AI 來了，學習方法、校園和教授會怎麼改變？有些觀點比較直接，歡迎一起討論。'],en:['Deconstructing education in the AI era','How might AI change the way we learn, the campus and the professor? Some views are blunt, so feel free to question them.']},
+{id:'folio',s:3,t:'map',a:['hs','edu'],m:'folio',y:2026,zh:['學習歷程檔案全圖','以「駱小白」為例，看六個部分怎麼連在一起，過去、現在、未來如何串成一條線。'],en:['A learning portfolio, mapped','How the six parts connect, and how past, present and future form one line.'],nz:'圖中的計分比例只是概略示意。各校系不同，請以當年度招生簡章為準。',ne:'The score weights on the map are only rough illustrations. They differ by department, so check the current admission guide.'},
+{id:'iv1',s:3,t:'video',a:['hs','edu'],u:'https://youtu.be/IcLYRy45Oxg',y:2020,d:'10:22',zh:['大學入學面試（上）：形式與內容','面試怎麼進行、會問什麼。刊登於「大學生揍馬該」頻道。'],en:['Admission interviews 1: format and content','How interviews run and what is asked. In Mandarin, on a student-run channel.']},
+{id:'iv2',s:3,t:'video',a:['hs','edu'],u:'https://youtu.be/OedWDhQ0hns',y:2020,d:'13:25',zh:['大學入學面試（下）：準備與模擬','學生可以怎麼準備，家長和老師可以怎麼陪練。'],en:['Admission interviews 2: preparing and practising','How students can prepare, and how parents and teachers can help them practise. In Mandarin.']},
+{id:'eot',s:3,t:'web',a:['hs','edu'],u:G+'EOT---Inclusive-Excellence_Excel-Over-Time/',y:2025,zh:['認識大學入學準備（EOT）','重點不是你從哪裡出發，而是如何持續成長。招生制度以學校公告為準。'],en:['Getting ready for university (EOT)','What counts is how you keep growing, not where you began. See the university\u2019s notices for actual admission rules.']}
 ];
 const L={
-zh:{brand:'世界・產業・自己',n1:'策略',n2:'學習',n3:'戰術',n4:'起點卡',listen:'語音導覽',pause:'暫停',resume:'繼續',stop:'停止',lang:'English',light:'淺色',dark:'深色',
+zh:{brand:'世界・產業・自己',n1:'策略',n2:'學習',n3:'準備',n4:'起點卡',listen:'語音導覽',pause:'暫停',resume:'繼續',stop:'停止',lang:'English',light:'淺色',dark:'深色',
 h1:'看見世界，了解產業，塑造你自己',lead:'學習歷程檔案是申請大學的必備文件，也是認識自己的好機會。還不確定想念什麼、想做什麼，都沒關係。從一個問題開始，慢慢找到自己的方向。',cta1:'從我的問題開始',cta2:'寫一張起點卡',
 fh:'你現在最想解決哪件事？',
-s1h:'策略：先想清楚往哪裡去',s1p:'以終為始。先看世界與產業需要什麼，再回頭想大學可以學什麼、高中可以先試什麼。',
-s2h:'學習：AI 時代，怎麼自己學',s2p:'AI 可以幫你完成作品，能力還是要自己累積。先從找到動機、問出好問題開始。',
-s3h:'戰術：把檔案講成自己的故事',s3p:'點選檔案的六個部分，看看各自在回答什麼。粗框標出的兩個，通常最需要花時間思考。',
+s1h:'策略：先想清楚往哪裡去',s1p:'先想想未來想過什麼樣的生活，再回頭看大學可以學什麼、高中可以先試什麼。',
+s2h:'學習：AI 時代，怎麼自己學',s2p:'AI 可以幫忙完成作業，能力還是要靠自己累積。先從想學的理由和一個好問題開始。',
+s3h:'準備：把檔案講成自己的故事',s3p:'點選檔案的六個部分，看看各自在回答什麼。粗框標出的兩個，通常最需要花時間思考。',
 ch:'我的起點卡',cp:'寫一兩句就好，不必完美。內容只存在你這台裝置的瀏覽器，不會傳給任何人。',copy:'複製全文',copied:'已複製',clear:'清除',sure:'再按一次確定清除',close:'關閉',
-foot:'國立暨南國際大學國際企業學系',yt:'更多影片（YouTube）',all:'全部',web:'網頁',video:'影片',map:'心智圖',hs:'高中生',uni:'大學生',edu:'師長',fit:'適合：',open:'開啟',view:'看大圖',seen:'標記看過',seen1:'已看過',prog:'已看過 {n} / {t}',none:'這一區沒有符合條件的成品。',sheet:'我的起點卡',empty:'還沒寫',toCard:'寫起點卡',step:'第 {n} 步',nocopy:'無法複製，請手動選取卡片文字'},
-en:{brand:'World, industry, you',n1:'Strategy',n2:'Learning',n3:'Tactics',n4:'My card',listen:'Audio guide',pause:'Pause',resume:'Resume',stop:'Stop',lang:'中文',light:'Light',dark:'Dark',
+foot:'國立暨南國際大學國際企業學系',yt:'更多影片（YouTube）',all:'全部',web:'網頁',video:'影片',map:'心智圖',hs:'高中生',uni:'大學生',edu:'家長與老師',fit:'適合：',open:'開啟',view:'看大圖',seen:'標記看過',seen1:'已看過',prog:'已看過 {n} / {t}',none:'這一區沒有符合條件的內容。',sheet:'我的起點卡',empty:'還沒寫',toCard:'寫起點卡',step:'第 {n} 步',nocopy:'無法複製，請手動選取卡片文字'},
+en:{brand:'World, industry, you',n1:'Strategy',n2:'Learning',n3:'Preparing',n4:'My card',listen:'Audio guide',pause:'Pause',resume:'Resume',stop:'Stop',lang:'中文',light:'Light',dark:'Dark',
 h1:'See the world, understand industry, shape yourself',lead:'A learning portfolio is required for university admission in Taiwan. It is also a good chance to get to know yourself. Not sure what to study or do yet? That\u2019s fine. Start with one question and find your direction from there.',cta1:'Start with my question',cta2:'Write a starting card',
 fh:'What do you most want to work out?',
-s1h:'Strategy: decide where you are heading',s1p:'Begin with the end in mind. See what the world and its industries need, then think about what to study and what to try in high school.',
-s2h:'Learning: teaching yourself in the AI era',s2p:'AI can help you finish the work, but ability is yours to build. Start with motivation and good questions.',
-s3h:'Tactics: turn your portfolio into your story',s3p:'Choose any of the six parts to see the question it answers. The two with a heavy border usually need the most thought.',
+s1h:'Strategy: decide where you are heading',s1p:'Picture the life you would like, then work back to what university can teach you and what you can try in high school.',
+s2h:'Learning: teaching yourself in the AI era',s2p:'AI can help with the work, but the ability is yours to build. Start with a reason to learn and one good question.',
+s3h:'Preparing: turn your portfolio into your story',s3p:'Choose any of the six parts to see the question it answers. The two with a heavy border usually need the most thought.',
 ch:'My starting card',cp:'A sentence or two is enough. It need not be perfect. Your words stay in this browser on this device and are sent to no one.',copy:'Copy all',copied:'Copied',clear:'Clear',sure:'Press again to clear',close:'Close',
-foot:'Department of International Business Studies, National Chi Nan University',yt:'More videos (YouTube)',all:'All',web:'Web lesson',video:'Video',map:'Mind map',hs:'High school',uni:'University',edu:'Educators',fit:'For: ',open:'Open',view:'View map',seen:'Mark as seen',seen1:'Seen',prog:'{n} of {t} seen',none:'Nothing here matches this filter.',sheet:'My starting card',empty:'Not written yet',toCard:'Write my card',step:'Step {n}',nocopy:'Copy failed. Please select the card text'}
+foot:'Department of International Business Studies, National Chi Nan University',yt:'More videos (YouTube)',all:'All',web:'Web lesson',video:'Video',map:'Mind map',hs:'High school',uni:'University',edu:'Parents and teachers',fit:'For: ',open:'Open',view:'View map',seen:'Mark as seen',seen1:'Seen',prog:'{n} of {t} seen',none:'Nothing here matches this filter.',sheet:'My starting card',empty:'Not written yet',toCard:'Write my card',step:'Step {n}',nocopy:'Copy failed. Please select the card text'}
 };
 const RINGS=[
-{m:'world',zh:['世界','哪些改變正在影響你的未來？科技、人口、環境與國際情勢，都會改變產業需要的人。'],en:['World','Which changes are shaping your future? Technology, population, environment and geopolitics all change the people industry needs.']},
-{m:'industry',zh:['產業','你知道的工作有幾種？從行業一路看到職務，選系時才知道自己在選什麼。'],en:['Industry','How many kinds of job can you name? Trace industry down to job role, and you will know what you are choosing.']},
+{m:'world',zh:['世界','哪些改變正在影響你的未來？科技、人口、環境與國際情勢，都會改變產業需要什麼樣的人。'],en:['World','Which changes are shaping your future? Technology, population, environment and geopolitics all change the people industry needs.']},
+{m:'industry',zh:['產業','你知道的工作有幾種？從行業一路看到職務，選系時會更清楚自己在選什麼。'],en:['Industry','How many kinds of job can you name? Trace an industry down to its job roles, and choosing a major gets clearer.']},
 {m:'self',zh:['自己','你已經會什麼、想去哪裡、中間還缺什麼？缺的那一塊，正是大學可以幫你補上的。'],en:['You','What can you do, where do you want to go, and what is missing? University can help you fill that gap.']}];
 const QS=[
 {zh:'我還不知道想念什麼系',en:'I don\u2019t know what to study',p:['world','industry','fivep']},
@@ -153,20 +153,22 @@ const QS=[
 {zh:'我提不起勁讀書',en:'I can\u2019t get motivated',p:['motiv','fivep','card']},
 {zh:'有了 AI，我還要學什麼？',en:'With AI, what should I still learn?',p:['think','agentic','decon']},
 {zh:'學習歷程檔案怎麼整理？',en:'How do I organise my portfolio?',p:['folio','self','card']},
-{zh:'我快要面試了',en:'My interview is coming up',p:['iv1','iv2','folio']}];
+{zh:'我快要面試了',en:'My interview is coming up',p:['iv1','iv2','folio']},
+{zh:'我是家長，想陪孩子找方向',en:'I\u2019m a parent who wants to help',p:['world','fivep','folio']},
+{zh:'我是老師，想帶學生準備',en:'I\u2019m a teacher helping students prepare',p:['motiv','folio','iv2']}];
 const SIX=[
-{zh:['基本資料','你是誰。確認正確即可。'],en:['Basic details','Who you are. Just make sure it is correct.']},
-{zh:['修課紀錄','你修過什麼、學得如何。這是平時的累積，不必另外包裝。'],en:['Course record','What you took and how it went. It builds up over time and needs no packaging.']},
-{zh:['課程學習成果','你做出了什麼。從每學期上傳的檔案中挑選，探究、實作與書面報告都可以。'],en:['Course work','What you made. Choose from files uploaded each term: inquiry, practical work or written reports.']},
+{zh:['基本資料','你是誰。確認資料正確就好。'],en:['Basic details','Who you are. Just make sure it is correct.']},
+{zh:['修課紀錄','你修過什麼、學得如何。這是平時的累積，不需要另外包裝。'],en:['Course record','What you took and how it went. It builds up over time and needs no packaging.']},
+{zh:['課程學習成果','你做出了什麼。從每學期上傳的檔案中挑選，探究、實作與書面報告都可以。'],en:['Coursework','What you made. Choose from files uploaded each term: inquiry, practical work or written reports.']},
 {zh:['多元表現','課堂以外的你。幹部與社團、競賽與檢定、自主學習計畫與成果。'],en:['Activities','You beyond class: leadership, clubs, contests, certificates and self-directed projects.']},
 {k:1,zh:['學習歷程自述','過去的反思、現在的就讀動機與學習計畫、未來的生涯規劃，要能連成一條線。面試常從這裡問起。'],en:['Personal statement','Past reflection, present motivation and study plan, future career: make them one line. Interview questions often start here.']},
-{k:1,zh:['多元表現綜整心得','不是再列一次活動，而是說明這些經驗合起來，讓你有什麼改變。'],en:['Reflection on activities','Don\u2019t list the activities again. Explain how, taken together, they changed you.']}];
+{k:1,zh:['多元表現綜整心得','不用再列一次活動，說說這些經驗合起來，讓你有什麼改變。'],en:['Reflection on activities','Don\u2019t list the activities again. Explain how, taken together, they changed you.']}];
 const F=[
 {id:'c1',zh:['過去','哪一件事改變了我的想法？'],en:['Past','What changed the way I think?']},
 {id:'c2',zh:['動機','為什麼是這個系，而不是別的系？'],en:['Motivation','Why this major and not another?']},
 {id:'c3',zh:['現在','我還缺哪些知識、技能或態度？'],en:['Now','Which knowledge, skills or attitudes do I still lack?']},
 {id:'c4',zh:['未來','大學畢業三年後，我想做什麼樣的工作、過什麼樣的生活？'],en:['Future','Three years after graduating, what work and life do I want?']},
-{id:'c5',o:1,zh:['我最看重的 P','五對原則中，現在對我最重要的是？'],en:['My leading P','Which pair matters most to me now?']},
+{id:'c5',o:1,zh:['我最看重的事','下面五項，現在對我最重要的是？'],en:['What matters most','Which of these five matters most to me now?']},
 {id:'c6',zh:['下一步','兩週內，我會做哪一件具體的事？'],en:['Next step','What one concrete thing will I do within two weeks?']}];
 const P5={zh:['熱情與意義','專業與進步','回報與繁榮','同儕與夥伴','耐心與堅持'],en:['Passion and purpose','Profession and progress','Payoff and prosperity','Peers and partners','Patience and persistence']};
 
